@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clase 6 - Ejercicios JS</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+<div class="container my-5">
+    <h1 class="mb-4">Clase 6 - Ejercicios de JavaScript</h1>
+
+    <!-- Calculadora -->
+    <div class="card mb-4">
+        <div class="card-body">
+            <h5 class="card-title">Calculadora Básica</h5>
+            <input type="number" id="num1" placeholder="Número 1" class="form-control mb-2">
+            <input type="number" id="num2" placeholder="Número 2" class="form-control mb-2">
+            <select id="operacion" class="form-select mb-2">
+                <option value="sumar">Sumar</option>
+                <option value="restar">Restar</option>
+                <option value="multiplicar">Multiplicar</option>
+                <option value="dividir">Dividir</option>
+            </select>
+            <button onclick="calcular()" class="btn btn-primary">Calcular</button>
+            <p class="mt-2" id="resultado"></p>
+        </div>
+    </div>
+
+    <!-- Números Primos -->
+    <div class="card mb-4">
+        <div class="card-body">
+            <h5 class="card-title">Verificar Número Primo</h5>
+            <input type="number" id="numeroPrimo" placeholder="Ingrese un número" class="form-control mb-2">
+            <button onclick="verificarPrimo()" class="btn btn-primary">Verificar</button>
+            <p class="mt-2" id="primoResultado"></p>
+        </div>
+    </div>
+
+    <!-- Suma de pares -->
+    <div class="card mb-4">
+        <div class="card-body">
+            <h5 class="card-title">Suma de Números Pares hasta N</h5>
+            <input type="number" id="numPares" placeholder="Ingrese N" class="form-control mb-2">
+            <button onclick="sumarPares()" class="btn btn-primary">Sumar</button>
+            <p class="mt-2" id="sumaParesResultado"></p>
+        </div>
+    </div>
+
+    <!-- Conversión TC -->
+    <div class="card mb-4">
+        <div class="card-body">
+            <h5 class="card-title">Conversión de Moneda (USD a SVC)</h5>
+            <input type="number" id="usd" placeholder="Ingrese dólares" class="form-control mb-2">
+            <button onclick="convertirTC()" class="btn btn-primary">Convertir</button>
+            <p class="mt-2" id="tcResultado"></p>
+        </div>
+    </div>
+</div>
+
+<!-- Archivos JS externos -->
+<script src="calculadora.js"></script>
+<script src="numerosPrimos.js"></script>
+<script src="sumaPares.js"></script>
+<script src="conversionTC.js"></script>
+</body>
+</html>

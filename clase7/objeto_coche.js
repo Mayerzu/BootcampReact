@@ -1,0 +1,6 @@
+let coche = {
+    marca: "Toyota",
+    modelo: "Corolla",
+    ano: 2020
+};
+console.log(coche);

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hero con Gradiente</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        .hero {
+            background: linear-gradient(135deg, #6b48ff, #00d4ff);
+        }
+    </style>
+</head>
+<body class="font-roboto">
+    <section class="hero text-white p-12">
+        <div class="container mx-auto grid md:grid-cols-2 gap-8 items-center">
+            <div>
+                <h1 class="text-4xl font-bold mb-4">Título Hero</h1>
+                <p class="mb-6">Subtítulo descriptivo del hero.</p>
+                <button class="bg-white text-blue-600 font-bold py-2 px-4 rounded hover:bg-gray-200">
+                    Botón
+                </button>
+            </div>
+            <div>
+                <img src="https://via.placeholder.com/300x200" alt="Imagen Hero" class="w-full rounded-lg">
+            </div>
+        </div>
+    </section>
+</body>
+</html>

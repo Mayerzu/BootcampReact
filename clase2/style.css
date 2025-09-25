@@ -1,0 +1,35 @@
+body {
+    margin: 20px; /* Margen externo */
+}
+
+h1 {
+    color: #333; /* Color texto gris oscuro */
+    border: 2px solid black; /* Borde solid negro */
+    padding: 10px; /* Margen interno (padding) */
+}
+
+p {
+    background-color: #f0f0f0; /* Fondo gris claro para todos los párrafos */
+}
+
+.parrafo1 {
+    color: red; /* Texto rojo */
+    border: 1px solid red; /* Borde solid rojo */
+    margin: 10px; /* Margen externo */
+}
+
+.parrafo2 {
+    color: blue; /* Texto azul */
+    border: 1px dashed blue; /* Borde dashed azul */
+    margin: 10px;
+}
+
+.parrafo3 {
+    color: green; /* Texto verde */
+    border: 1px dotted green; /* Borde dotted verde */
+    margin: 10px;
+}
+
+ul {
+    list-style-type: square; /* Estilo de lista */
+}
